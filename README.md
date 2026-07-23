@@ -1,6 +1,11 @@
 ACTIVITY 2 
 https://drive.google.com/file/d/1zj3N_4Ry-mPBHKqDnhn7b4xs1fROecHh/view?usp=sharing
 
+ACTIVITY 1
+https://drive.google.com/file/d/1UpskTlBrLGH5XQedhQkHYg2K-rWSiRQ4/view?usp=drivesdk
+https://drive.google.com/file/d/1U22aJJu71Q43pcmZY0rf6Qyq_6CkIp_B/view?usp=drivesdk
+https://drive.google.com/file/d/12ZUa-TNjEWCzkm7gscVQDq23kdypH28s/view?usp=drivesdk
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
